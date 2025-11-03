@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+<body>
+    <div>
+        <hr class="linea-rosa">
+
+        <div class="encabezado ancho margen">
+            <div class="logotipo">
+                <img src="imagenes/logocabecera.jpg" alt="">
+            </div>
+            <div class="redes-sociales">
+                <a href=""><img src="imagenes/icono_facebook.jpg" alt=""></a>
+                <a href=""><img src="imagenes/icono_instagram.jpg" alt=""></a>
+                <a href=""><img src="imagenes/icono_twitter.jpg" alt=""></a>  
+            </div>
+        </div>
+
+        <div class="menu-principal">
+            <a href="#">GALERIA</a>
+            <a href="#">PRECIOS</a>
+            <a href="#">CONTACTANOS</a>
+            <a href="#">EQUIPOS</a>
+        </div>
+
+        <div class="fondo-piedras">
+            <h1>PROMOCIONES DE MARZO</h1>
+            <p>Se acerca la temporada de la playa y por eso preparamos estas dos <br> promociones idales para ti.</p>
+            <a href="#">Solicitar Promocion</a>
+            <a href="#">Ver Videos</a>
+        </div>
+
+        <div class="contenedor-productos">
+            <div class="texto-productos">
+                <h2>Los productos Science of Beauty</h2>
+                <br>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente quam tempore illum officia ipsum quis, magnam optio, magni architecto necessitatibus dolor animi ullam explicabo vero. Aspernatur similique autem quam nostrum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus expedita voluptas, facilis laborum possimus maiores error illum quam doloribus, soluta a ipsum, enim minima modi quisquam?</p>
+            </div>
+            <div class="imagen-productos">
+                <img src="imagenes/fotovelas.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="contenedor-vacantes">
+            <h2 class="titulo">Buscamos talento para agregarlo a nuestro equipo</h2>
+            <br>
+            <div class="imagen-vacantes">
+                <img src="imagenes/fotoaromatizante.jpg" alt="">
+            </div>
+            <div class="texto-vacantes">
+                <h2>Puesto de trabajo para Recepcionista</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam hic, reiciendis adipisci nobis, consectetur praesentium eaque expedita deleniti excepturi quae iste eius odit repellendus fuga asperiores delectus velit? Odio, modi.</p>
+                <h2>Puesto de trabajo para Masajista</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam hic, reiciendis adipisci nobis, consectetur praesentium eaque expedita deleniti excepturi quae iste eius odit repellendus fuga asperiores delectus velit? Odio, modi.</p>        
+                <h2>Puesto de trabajo para Nutriologo</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam hic, reiciendis adipisci nobis, consectetur praesentium eaque expedita deleniti excepturi quae iste eius odit repellendus fuga asperiores delectus velit? Odio, modi.</p>
+            </div>
+        </div>
+
+        <div class="contenedor-contacto">
+            <div class="texto-contacto">
+                <h2>Recibe noticias y promociones <br> de SPA SALON</h2>
+                <p>Un lugar para consentirte de pies a cabeza <br>
+                    Servicio de salón estética y Spa personalizado.
+                </p>
+                <br>
+                <p><span class="texto-rosa">TELEFONO:</span> 999 420 8871</p>
+                <br>
+                <p><span class="texto-rosa">CORREO:</span> info@spasalon.com</p>
+                <form id="formulario" class="formulario" action="">
+                    <label for="">Tu dirección de correo electrónico</label>
+                    <br>
+                    <input placeholder="tunombre@example.com" type="email" name="email" id="email">
+                    <br>
+                    <button id="btn_validar" type="button">Enviar</button>
+                </form>
+            </div>
+            <div class="video-instalaciones">
+                <h2>Nuestras instalaciones</h2>
+                <iframe width="570" height="300" src="https://www.youtube.com/embed/w4qaODLR_Xg" title="SPA RECEPTION INTERIOR DESIGN - SPA HOA PHAM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="pie-pagina">
+            <div class="imagen-pie">
+                <img src="imagenes/logo_spa.png" alt="">
+            </div>
+            <div class="texto-pie">
+                <h2>Roger Fernando Gonzalez Pereira</h2>
+                <h2>Programación Web</h2>
+                <h2>7SB</h2>
+            </div>
+        </div>
+        <hr class="linea-rosa">
+    </div>
+    <script type="text/javascript">
+        $("#btn_validar").click(function(){ 
+        if($("#email").val() == "") { 
+            alert("El campo nombre es obligatorio"); 
+            $("#email").focus(); 
+            return false; 
+        }
+        document.getElementById("formulario").submit();
+        });
+    </script>
+</body>
+</html>

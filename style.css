@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Helvetica;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333;
+}
+.ancho{
+    max-width: 1200px;
+    margin: auto;
+
+}
+.margen{
+    padding: 15px;
+}
+.centrar{
+    text-align: center;
+}
+.linea-rosa{
+    border: 10px solid #ff3281;
+}
+.encabezado{
+    background-color: #fff9f1;
+    margin: auto;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+.logotipo{
+    display: inline-block;
+    width: 40%;
+    vertical-align: middle;
+}
+.redes-sociales{
+    display: inline-block;
+    width: 50%;
+    vertical-align: middle;
+    margin-left: 15px ;
+    text-align: right;
+
+}
+.menu-principal{
+    width: 1200px;
+    border: #333 solid 3px;
+    text-align: center;
+    margin: auto;
+    padding: 5px;
+}
+.menu-principal a{
+    margin-left: 150px;
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+    font-weight: bold;
+}
+.menu-principal a:nth-child(1){
+    margin-left: 0px;
+}
+.fondo-piedras{
+    position: relative;
+    text-align: center;
+    color: white;
+    background-image: url(imagenes/fondopiedras.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 475px;
+    margin-top: 30px;
+    padding-top: 80px;
+    display: block;
+    border-radius: 6px;
+    border-width: 1.5px;
+}
+.fondo-piedras h1{
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 8px #00000060;
+}
+.fondo-piedras p{
+    font-size: 20px;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 8px #00000060;
+}
+.fondo-piedras a{
+    display: inline-block;
+    color: white;
+    background-color: #ff3281;
+    border: none;
+    padding: 15px 35px;
+    margin: 0 10px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 18px;
+    vertical-align: middle;
+}
+.fondo-piedras a:last-child{
+    background-color: transparent;
+    color: white;
+    border: 2px solid #ff3281;
+}
+.contenedor-productos, .contenedor-contacto{
+    width: 1200px;
+    margin: auto;
+    border: 1px solid ;
+    padding: 12px;
+    border-radius: 6px;
+    border-width: 1.5px;
+}
+.imagen-productos{
+    display: inline-block;
+    vertical-align:top;
+    width: 50%;
+    text-align: right;
+}
+.texto-productos{
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    text-align: left; 
+    line-height: 30px;
+}
+.contenedor-vacantes{
+    background-color: #fff9f1;
+    margin: auto;
+    border: 1px solid;
+    padding: 10px;
+    border-radius: 6px;
+    border-width: 1.5px;
+}
+.imagen-vacantes{
+    display: inline-block;
+    width: 30%;
+    vertical-align: middle;
+    margin-left: 122px;
+    border-radius: 15px;
+}
+.texto-vacantes{
+    display: inline-block;
+    width: 50%;
+    vertical-align: top;
+    margin-left: 60px;
+    line-height: 28px;
+}
+.titulo{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.texto-contacto{
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+}
+.video-instalaciones{
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    margin-left: 60px;
+}
+.pie-pagina{
+    background-color: #fff9f1;
+    padding: 20px;
+}
+.imagen-pie{
+    display: inline-block;
+    width: 20%;
+    vertical-align: top;
+    margin-left: 100px;
+}
+.imagen-pie img{
+    width: 100px;
+}
+.texto-pie{
+    display: inline-block;
+    width: 60%;
+    vertical-align: top;
+    margin-left: 50px;
+    line-height: 28px;
+    text-align: right;
+    color: #ff3281;
+    font-size: 13px;
+}
+.formulario{
+    margin-top: 20px;
+    border: 2px solid #ff3281;
+    padding: 10px;
+}
+input{
+    width: 100%;
+    height: 35px;
+}
+button{
+    color: white;
+    background-color: black;
+    padding: 10px;
+    margin-top: 10px;
+    width: 150px;
+}
+
+.fondo-piedras a {
+    display: inline-block;
+    color: white;
+    background-color: #ff3281;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    margin-right: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: background 0.2s;
+}
+.fondo-piedras a:last-child {
+    background-color: transparent;
+    border: #ff3281 solid 2px;
+}
+
+.formulario button {
+    color: white;
+    background-color: black;
+    border: none;
+    padding: 10px 0;
+    width: 150px;
+    font-weight: bold;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.formulario input {
+    margin: 10px 0 10px 0;
+    border-radius: 3px;
+    padding-left: 10px;
+    font-size: 15px;
+    height: 35px;
+    width: 100%;
+}
+
+
+.texto-rosa {
+    color: #ff3281;
+    font-weight: bold;
+}
+
+
+.titulo, h2, h3 {
+    font-weight: bold;
+    color: #333;
+}
+
+.ancho, .contenedor-productos, .contenedor-contacto, .contenedor-vacantes {
+    border-radius: 6px;
+    border-width: 1.5px;
+}
